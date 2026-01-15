@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+
+body{
+  margin: 0;
+  padding: 20px;
+  background: rgba(0,0,0,0.901);
+  color: white;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* grid container */
+.video-library{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* each video card */
+.video-card{
+  border: 1px solid hsla(0, 0%, 80%, 0.12);
+  border-radius: 10px;
+  padding: 10px;
+  background: hsla(0, 0%, 100%, 0.03);
+  transition: transform 0.15s, background-color 0.15s;
+}
+
+.video-card:hover{
+  transform: scale(1.01);
+  background: hsla(0, 0%, 64%, 0.15);
+  z-index: 1;
+}
+
+/* make videos responsive + consistent */
+.video-card video{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
